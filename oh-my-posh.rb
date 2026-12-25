@@ -1,11 +1,11 @@
 class OhMyPosh < Formula
   desc "Prompt theme engine for any shell"
   homepage "https://ohmyposh.dev"
-  url "https://github.com/JanDeDobbeleer/oh-my-posh/archive/v33.5.0.tar.gz"
+  url "https://github.com/JanDeDobbeleer/oh-my-posh/archive/v33.5.1.tar.gz"
   head "https://github.com/JanDeDobbeleer/oh-my-posh.git", branch: "main"
-  sha256 "1e647e6fb612b2fe7f9e0c5cd4edaacbaf8158858913465d3ddcd39053ef5a60"
+  sha256 "9b87bb3012a770d4ee2248d33cc9407b8851e15a85121e3d269be5c7ace87aa8"
   license "MIT"
-  version "33.5.0"
+  version "33.5.1"
 
   depends_on "go@1.27" => :build
 
@@ -13,7 +13,7 @@ class OhMyPosh < Formula
     Dir.chdir("src") do
       ENV["GOEXPERIMENT"] = "greenteagc,jsonv2"
       ENV["GOPROXY"] = ENV.has_key?("HOMEBREW_GOPROXY") ? ENV["HOMEBREW_GOPROXY"] : ""
-      system("go build -buildvcs=false -o=oh-my-posh -ldflags=\"-s -w -X 'github.com/jandedobbeleer/oh-my-posh/src/build.Version=33.5.0' -X 'github.com/jandedobbeleer/oh-my-posh/src/build.Date=2026-12-25T21:36:22Z'\"")
+      system("go build -buildvcs=false -o=oh-my-posh -ldflags=\"-s -w -X 'github.com/jandedobbeleer/oh-my-posh/src/build.Version=33.5.1' -X 'github.com/jandedobbeleer/oh-my-posh/src/build.Date=2026-12-25T21:54:48Z'\"")
       bin.install "oh-my-posh"
     end
     mv "themes", prefix

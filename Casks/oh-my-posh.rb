@@ -1,14 +1,14 @@
 cask "oh-my-posh" do
     desc "Prompt theme engine for any shell"
     homepage "https://ohmyposh.dev"
-    version "33.5.0"
+    version "33.5.1"
     name "oh-my-posh"
 
     on_macos do
         arch arm: "arm64", intel: "amd64"
         url "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v#{version}/posh-darwin-#{arch}"
-        sha256 arm:   "de4512d1142fb9a97060ffa1c1afc85f3284702342ed5b085e419b9bee4a8ff7",
-               intel: "174fdc9fb0620616841f7eb70164a9df0f97a249fb0a7f48c75456fb551b10d8"
+        sha256 arm:   "81475c5964c8fbf41916ffa5f074275a72d65d3d15d035595feae61a20ec7b8d",
+               intel: "b278ffc254755c282912d9b68a0c3fabe58241840280c47d03c201a42484d97c"
         binary "posh-darwin-#{arch}", target: "oh-my-posh"
     end
 
